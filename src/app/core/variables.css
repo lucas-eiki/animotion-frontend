@@ -1,0 +1,17 @@
+:root {
+    --primario: #27418C;
+    --secundario: #2D61A6;
+    --terciario: #73A9D9;
+    --contraste: #F25C93;
+    --contraste-hover: #d15180;
+
+    --color-claro: #eee;
+    --color-meio-claro: #bbb;
+    --color-meio-escuro: #999;
+    --color-escuro: #555;
+    --escuro: #110E26;
+
+    --font-size-titulo-secao: 3rem;
+
+    --font-weight-titulo-secao: 600;
+}
