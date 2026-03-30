@@ -1,0 +1,156 @@
+#definicao {
+    padding: 64px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 128px;
+}
+
+.definicao-info {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 670px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.info-container .p-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.info-container p {
+    color: var(--color-escuro);
+    font-size: 1.5rem;
+}
+
+.definicao-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.definicao-cta p {
+    font-size: 1.25rem;
+    color: #666666;
+}
+
+.definicao-cta .definicao-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: fit-content;
+}
+
+.fps-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fps-buttons button {
+    background-color: var(--primario);
+    color: var(--color-claro);
+    padding: 12px 32px;
+    border-radius: 12px;
+    box-shadow: 0 8px #1D3373;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.fps-buttons button:hover {
+    background-color: #233a80;
+    color: #ddd;
+}
+
+button:disabled {
+    background-color: var(--color-escuro);
+    cursor: default;
+}
+
+.fps-buttons button:disabled {
+    box-shadow: 0 8px var(--escuro);
+}
+
+.fps-buttons button:disabled:hover {
+    background-color: var(--color-escuro);
+    color: var(--color-claro);
+}
+
+.fps-buttons button.selecionado:disabled:hover {
+    background-color: var(--terciario);
+    color: var(--escuro);
+}
+
+.fps-buttons button.selecionado {
+    position: relative;
+    top: 6px;
+    background-color: var(--terciario);
+    box-shadow: none;
+    color: var(--escuro);
+}
+
+.definicao-buttons .cta-button {
+    padding: 12px 32px;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 330px;
+    cursor: pointer;
+}
+
+.definicao-buttons .cta-button::before {
+    content: '';
+    background-image: url(../assets/images/icons/start-icon.png);
+    background-size: contain;
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+#btn-toggle-animacao.animando {
+    background-color: #F70100;
+}
+
+#btn-toggle-animacao.animando:hover {
+    background-color: #e00101;
+}
+
+#btn-toggle-animacao.animando::before {
+    background-image: url(../assets/images/icons/stop-icon.png);
+}
+
+#btn-toggle-animacao:disabled:hover {
+    background-color: var(--color-escuro);
+    cursor: default;
+}
+
+#definicao img {
+    height: 600px;
+    width: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#definicao .img-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.img-container a {
+    color: var(--color-escuro);
+}
+
+.img-container a:hover {
+    text-decoration: underline;
+}
