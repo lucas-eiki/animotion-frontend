@@ -1,0 +1,52 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--escuro);
+    padding: 16px 96px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.logo-animotion {
+    width: 260px;
+    height: 80px;
+}
+
+header nav {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+header nav a {
+    color: var(--color-claro);
+    font-size: 1.5rem;
+}
+
+.links {
+    display: flex;
+    gap: 36px;
+}
+
+.header-cta {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.cta-button {
+    background-color: var(--contraste);
+    color: #fff;
+    border-radius: 12px;
+    transition: 0.2s ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: #d15180;
+}
+
+.header-cta .cta-button {
+    padding: 10px 16px;
+}
