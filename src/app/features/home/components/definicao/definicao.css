@@ -109,7 +109,7 @@ button:disabled {
 
 .definicao-buttons .cta-button::before {
     content: '';
-    background-image: url(../assets/images/icons/start-icon.png);
+    background-image: url(/assets/images/icons/start-icon.png);
     background-size: contain;
     width: 20px;
     height: 20px;
@@ -125,7 +125,7 @@ button:disabled {
 }
 
 #btn-toggle-animacao.animando::before {
-    background-image: url(../assets/images/icons/stop-icon.png);
+    background-image: url(/assets/images/icons/stop-icon.png);
 }
 
 #btn-toggle-animacao:disabled:hover {
