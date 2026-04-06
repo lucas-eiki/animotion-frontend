@@ -21,14 +21,14 @@
 }
 
 .hero-info h1 {
-    color: var(--color-claro);
-    font-size: 6rem;
+    color: var(--cor-claro);
+    font-size: var(--texto-enorme);
     line-height: 90%;
 }
 
 .hero-info p {
-    color: var(--color-meio-claro);
-    font-size: 2rem;
+    color: var(--cor-cinza-claro);
+    font-size: var(--texto-medio);
 }
 
 .hero-cta {
@@ -39,14 +39,14 @@
 }
 
 .hero-cta .cta-button {
-    font-size: 2rem;
+    font-size: var(--texto-medio);
     padding: 16px 32px;
-    color: #fff;
+    color: var(--cor-branco);
 }
 
 .hero-cta a {
-    color: var(--color-meio-claro);
-    font-size: 1.25rem;
+    color: var(--cor-cinza-claro);
+    font-size: var(--texto-minusculo);
 }
 
 .hero-cta .login-button:hover {
