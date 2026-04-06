@@ -5,19 +5,18 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 64px;
-    padding-bottom: 128px;
-    height: 800px;
+    gap: 16px;
+    height: 300px;
+    padding: 32px;
 }
 
 .hero-info {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 8px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    width: 1090px;
 }
 
 .hero-info h1 {
@@ -28,7 +27,7 @@
 
 .hero-info p {
     color: var(--cor-cinza-claro);
-    font-size: var(--texto-medio);
+    font-size: var(--texto-pequeno);
 }
 
 .hero-cta {
@@ -39,8 +38,8 @@
 }
 
 .hero-cta .cta-button {
-    font-size: var(--texto-medio);
-    padding: 16px 32px;
+    font-size: var(--texto-pequeno);
+    padding: 8px 16px;
     color: var(--cor-branco);
 }
 
@@ -51,4 +50,29 @@
 
 .hero-cta .login-button:hover {
     text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+    .hero {
+        height: 800px;
+        padding: 128px;
+        gap: 64px;
+    }
+
+    .hero-info {
+        width: 1090px;
+        gap: 32px;
+    }
+
+    .hero-info p {
+        font-size: var(--texto-medio);
+    }
+
+    .hero-cta .cta-button {
+        font-size: var(--texto-medio);
+    }
+
+    .hero-cta .cta-button {
+        padding: 16px 32px;
+    }
 }
