@@ -37,7 +37,7 @@
     justify-content: space-between;
 }
 
-.citacoes li.reverso {
+.citacoes li.invertido {
     flex-direction: row-reverse;
 }
 
