@@ -1,18 +1,32 @@
 .cta {
     background-color: var(--terciario);
-    padding: 64px 128px;
+    padding: 24px 32px;
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
+    gap: 16px;
 }
 
 .cta-container p {
     color: #333;
-    font-size: 32px;
-    font-weight: var(--font-weight-titulo-secao);
+    font-size: var(--texto-medio);
+    font-weight: var(--weight-bold);
 }
 
 .cta .cta-button {
-    padding: 24px 128px;
-    font-size: 2rem;
+    padding: 12px;
+    text-align: center;
+    font-size: var(--texto-medio);
     border-radius: 24px;
+}
+
+@media (min-width: 992px) {
+    .cta {
+        padding: 64px 128px;
+        flex-direction: row;
+    }
+
+.cta .cta-button {
+    padding: 24px 128px;
+}
 }
