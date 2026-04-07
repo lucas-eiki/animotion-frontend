@@ -1,16 +1,18 @@
 #tipos {
-    background-color: var(--color-claro);
+    background-color: var(--cor-claro);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 64px 0;
+    padding: 32px 0;
     gap: 32px;
 }
 
 .tipos-animacoes {
     display: flex;
-    gap: 64px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .tipos-animacoes li {
@@ -18,10 +20,10 @@
 }
 
 .tipos-animacoes li img {
-    width: 300px;
-    height: 400px;
+    width: 150px;
+    height: 200px;
     object-fit: cover;
-    margin-bottom: 16px;
+    margin-bottom: 4px;
     border-radius: 8px;
 }
 
@@ -30,8 +32,8 @@
 }
 
 .tipo-info h3 {
-    font-size: 2.5rem;
-    font-weight: var(--font-weight-titulo-secao);
+    font-size: var(--texto-semi-grande);
+    font-weight: var(--weight-bold);
     text-align: center;
     margin-bottom: 4px;
     color: var(--escuro);
@@ -39,6 +41,22 @@
 
 .tipo-info p {
     width: fit-content;
-    font-size: 1.5rem;
-    color: var(--color-escuro);
+    font-size: var(--texto-pequeno);
+    color: var(--cor-escuro);
+}
+
+@media (min-width: 992px) {
+    #tipos {
+        padding: 64px 0;
+    }
+
+    .tipos-animacoes {
+        gap: 64px;
+    }
+
+    .tipos-animacoes li img {
+        width: 300px;
+        height: 400px;
+        margin-bottom: 16px;
+    }
 }
