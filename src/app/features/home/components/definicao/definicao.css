@@ -1,0 +1,201 @@
+#definicao {
+    padding: 32px 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.definicao-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 670px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-container h2 {
+    text-align: center;
+}
+
+.info-container .p-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-container p {
+    color: var(--color-escuro);
+    font-size: var(--texto-pequeno);
+}
+
+.definicao-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.definicao-cta p {
+    font-size: var(--texto-minusculo);
+    color: #666666;
+}
+
+.definicao-cta .definicao-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: fit-content;
+}
+
+.fps-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.fps-buttons button {
+    background-color: var(--primario);
+    color: var(--cor-claro);
+    padding: 12px 32px;
+    border-radius: 12px;
+    box-shadow: 0 8px #1D3373;
+    font-size: var(--texto-pequeno);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.fps-buttons button:hover {
+    background-color: #233a80;
+    color: #ddd;
+}
+
+button:disabled {
+    background-color: var(--cor-escuro);
+    cursor: default;
+}
+
+.fps-buttons button:disabled {
+    box-shadow: 0 8px var(--escuro);
+}
+
+.fps-buttons button:disabled:hover {
+    background-color: var(--cor-escuro);
+    color: var(--cor-claro);
+}
+
+.fps-buttons button.selecionado:disabled:hover {
+    background-color: var(--terciario);
+    color: var(--escuro);
+}
+
+.fps-buttons button.selecionado {
+    position: relative;
+    top: 6px;
+    background-color: var(--terciario);
+    box-shadow: none;
+    color: var(--escuro);
+}
+
+.definicao-buttons .cta-button {
+    padding: 12px 32px;
+    font-size: var(--texto-medio);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.definicao-buttons .cta-button::before {
+    content: '';
+    background-image: url(/assets/images/icons/start-icon.png);
+    background-size: contain;
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+#btn-toggle-animacao.animando {
+    background-color: #F70100;
+}
+
+#btn-toggle-animacao.animando:hover {
+    background-color: #e00101;
+}
+
+#btn-toggle-animacao.animando::before {
+    background-image: url(/assets/images/icons/stop-icon.png);
+}
+
+#btn-toggle-animacao:disabled:hover {
+    background-color: var(--cor-escuro);
+    cursor: default;
+}
+
+#definicao img {
+    height: 225px;
+    width: 157.5px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#definicao .img-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.img-container a {
+    font-size: var(--texto-minusculo);
+    color: var(--cor-escuro);
+}
+
+.img-container a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+    #definicao {
+        padding: 64px 0;
+        gap: 128px;
+        flex-direction: row;
+    }
+
+    .definicao-info {
+        gap: 48px;
+    }
+
+    .info-container {
+        text-align: start;
+        gap: 24px;
+    }
+
+    .info-container h2 {
+        text-align: start;
+    }
+
+    .info-container .p-container {
+        gap: 16px;
+    }
+
+    .definicao-cta {
+        align-items: flex-start;
+    }
+
+    .definicao-cta .definicao-buttons {
+        gap: 24px;
+    }
+
+    #definicao img {
+        height: 600px;
+        width: 420px;
+    }
+}

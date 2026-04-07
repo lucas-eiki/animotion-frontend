@@ -1,0 +1,19 @@
+<section id="licoes">
+    <div class="licoes-info">
+        <h2>Lições das animações</h2>
+        <p>Mais do que entretenimento, as animações nos ensinam lições que podemos levar para a vida, ensinando
+            valores, perspectivas diferentes e habilidades socioemocionais</p>
+    </div>
+
+    <ul class="citacoes">
+        @for (citacao of citacoes; track $index) {
+            <li [class.invertido]="citacao.invertido">
+                <div class="citacao-container">
+                    <p class="citacao">"{{citacao.citacao}}"</p>
+                    <p class="credito">{{citacao.credito}}</p>
+                </div>
+                <img [src]="citacao.imagem" [alt]="citacao.alt">
+            </li>
+        }
+    </ul>
+</section>

@@ -1,0 +1,101 @@
+#licoes {
+    background-color: var(--cor-escuro);
+    color: var(--cor-claro);
+    padding: 32px;
+}
+
+#licoes .licoes-info {
+    margin-bottom: 32px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.licoes-info h2 {
+    color: var(--cor-claro);
+}
+
+.licoes-info p {
+    color: var(--cor-cinza-claro);
+    width: 100%;
+    font-size: var(--texto-pequeno);
+}
+
+.citacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+.citacoes li {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.citacoes .citacao-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: var(--texto-pequeno);
+    width: 100%;
+}
+
+.citacao {
+    line-height: 140%;
+}
+
+.credito {
+    color: var(--cor-cinza-claro);
+}
+
+.citacoes li img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (min-width: 992px) {
+    #licoes {
+        padding: 64px 0 128px 0;
+    }
+
+    #licoes .licoes-info {
+        margin-bottom: 48px;
+        gap: 12px;
+    }
+
+    .licoes-info p {
+        width: 1064px;
+    }
+
+    .citacoes {
+        gap: 8px;
+    }
+
+    .citacoes li {
+        width: 1208px;
+        flex-direction: row;
+    }
+
+    .citacoes li.invertido {
+        flex-direction: row-reverse;
+    }
+
+    .citacoes .citacao-container {
+        width: 780px;
+        gap: 16px;
+    }
+
+    .citacoes li img {
+        width: 350px;
+        height: 350px;
+    }
+}

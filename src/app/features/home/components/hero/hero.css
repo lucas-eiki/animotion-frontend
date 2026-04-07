@@ -1,0 +1,78 @@
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/assets/images/animacoes.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    height: 300px;
+    padding: 32px;
+}
+
+.hero-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-info h1 {
+    color: var(--cor-claro);
+    font-size: var(--texto-enorme);
+    line-height: 90%;
+}
+
+.hero-info p {
+    color: var(--cor-cinza-claro);
+    font-size: var(--texto-pequeno);
+}
+
+.hero-cta {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hero-cta .cta-button {
+    font-size: var(--texto-pequeno);
+    padding: 8px 16px;
+    color: var(--cor-branco);
+}
+
+.hero-cta a {
+    color: var(--cor-cinza-claro);
+    font-size: var(--texto-minusculo);
+}
+
+.hero-cta .login-button:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+    .hero {
+        height: 800px;
+        padding: 128px;
+        gap: 64px;
+    }
+
+    .hero-info {
+        width: 1090px;
+        gap: 32px;
+    }
+
+    .hero-info p {
+        font-size: var(--texto-medio);
+    }
+
+    .hero-cta .cta-button {
+        font-size: var(--texto-medio);
+    }
+
+    .hero-cta .cta-button {
+        padding: 16px 32px;
+    }
+}

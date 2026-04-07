@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('./app/core/reset.css');
+@import url('./app/core/variables.css');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#definicao,
+#tipos,
+#licoes,
+#sobre {
+    scroll-margin-top: 112px;
+}
+
+.logo-animotion {
+    width: 260px;
+    height: 80px;
+}
+
+.cta-button {
+    background-color: var(--contraste);
+    color: #fff;
+    border-radius: 12px;
+    transition: 0.2s ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: var(--contraste-hover);
+}
+
+h2 {
+    font-size: var(--texto-grande);
+    font-weight: var(--weight-bold);
+    color: var(--cor-escuro);
+}
