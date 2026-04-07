@@ -1,0 +1,29 @@
+<section id="definicao">
+    <div class="definicao-info">
+        <div class="info-container">
+            <h2>Mas o que é animação?</h2>
+            <div class="p-container">
+                <p>É a arte de criar a ilusão de movimento exibindo rapidamente uma sequência de imagens
+                    estáticas.
+                </p>
+                <p>Quanto mais imagens por segundo, mais fluida será a animação.</p>
+            </div>
+        </div>
+        <div class="definicao-cta">
+            <p>Selecione uma taxa de quadros por segundo e observe a diferença entre elas:</p>
+            <div class="definicao-buttons">
+                <div class="fps-buttons">
+                    <button id="btn-12fps" onclick="selecionarFPS(12)">12 FPS</button>
+                    <button id="btn-24fps" onclick="selecionarFPS(24)">24 FPS</button>
+                </div>
+                <button id="btn-toggle-animacao" disabled onclick="toggleAnimacao()" class="cta-button">Iniciar
+                    animação</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="img-container">
+        <img id="img-frame" src="/assets/images/frames/12fps/frame-1.png" alt="frames">
+        <a target="_blank" href="https://www.youtube.com/watch?v=8MRDWFzOXe4">Crédito pelos frames</a>
+    </div>
+</section>
